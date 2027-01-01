@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+
+html, body, #root { min-height: 100%; }
+
+body {
+  background: #12100d;
+  color: #f5efe3;
+  font-family: Inter, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display { font-family: 'Playfair Display', Georgia, serif; }
+
+/* thin scrollbars for queue panels */
+.scroll-slim::-webkit-scrollbar { width: 6px; height: 6px; }
+.scroll-slim::-webkit-scrollbar-thumb { background: #332d23; border-radius: 99px; }
+
+input, select, textarea { outline: none; }
+input:focus, select:focus, textarea:focus { border-color: #d4a24e !important; box-shadow: 0 0 0 3px rgba(212,162,78,.18); }
+
+@keyframes pulse-dot { 0%,100% { opacity: 1; transform: scale(1);} 50% { opacity: .45; transform: scale(.8);} }
+.live-dot { animation: pulse-dot 1.6s ease-in-out infinite; }
+
+@keyframes slide-up { from { opacity: 0; transform: translateY(14px);} to { opacity: 1; transform: translateY(0);} }
+.slide-up { animation: slide-up .35s ease both; }
+
+@keyframes toast-in { from { opacity: 0; transform: translateY(10px) scale(.97);} to { opacity: 1; transform: translateY(0) scale(1);} }
+.toast-in { animation: toast-in .3s ease both; }
+
+@keyframes shimmer { from { background-position: -400px 0;} to { background-position: 400px 0;} }
+
+.bar-anim { transition: width .8s cubic-bezier(.22,1,.36,1); }
+
+canvas { display: block; }
